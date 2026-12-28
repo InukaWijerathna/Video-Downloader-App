@@ -1,4 +1,4 @@
-# Video Downloader 1.1
+# Video Downloader 1.1.1
 
 Build with JDK 21, Android SDK 35 and ./gradlew assembleDebug. Targets ARM64 Android 10+. Retains the original package for updates signed with the same key.
 
