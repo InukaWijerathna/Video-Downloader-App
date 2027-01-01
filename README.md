@@ -15,3 +15,9 @@ Launch directly to paste a link or update yt-dlp from GitHub. Uses youtubedl-and
 2. From each platform, share a public clip you own. Dismiss the dialog and verify the source app remains visible.
 3. Share again, select a resolution and verify progress while browsing. Play the saved file.
 4. Repeat for MP3, notifications denied, offline failure and two queued downloads.
+
+## Copyright and source availability
+
+Copyright © 2027 Inuka Wijerathna. All rights reserved to the original work.
+
+Source code is provided for reference. No open-source license is granted. Third-party components remain subject to their respective licenses.
