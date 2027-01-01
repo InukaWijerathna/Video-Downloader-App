@@ -1,8 +1,6 @@
 # Video Downloader
 
-Part of **Android Suite** — a collection of independent, focused Android applications.
-
-The source is prepared for v1.1.1. The updated signed APK is not yet published. See [release history](https://github.com/InukaWijerathna/android_Video-Downloader/releases).
+Release v1.1.1 lists `VideoDownloader-v1.1.1.apk` and `SHA256SUMS.txt`. See [release history](https://github.com/InukaWijerathna/Video-Downloader-App/releases).
 
 ## Build
 
